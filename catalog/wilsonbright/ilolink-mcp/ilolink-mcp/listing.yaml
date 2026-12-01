@@ -1,0 +1,15 @@
+description: ilolink publishes documents to shareable web pages and shows how
+  people read them. Its hosted MCP server lets any MCP client publish Markdown,
+  HTML, PDFs and images to a link, update them in place, read view and comment
+  analytics, and read or write a shared team registry of skills, specs, plans,
+  runbooks and decisions. OAuth sign-in in the browser, nothing to install.
+  Free for one person; team plans are a one-time payment.
+skills:
+  - Publish documents to shareable links
+  - Update or unpublish published documents
+  - List, search and fetch your documents
+  - Read document analytics and the dashboard link
+  - List and read team skills and artifacts
+  - Save or push team skills and artifacts
+  - Propose knowledge back to the team for review
+  - Review, archive and restore artifacts

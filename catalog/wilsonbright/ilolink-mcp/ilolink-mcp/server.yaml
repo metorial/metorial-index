@@ -1,0 +1,16 @@
+identifier: wilsonbright/ilolink-mcp/ilolink-mcp
+repo:
+  provider: github.com
+  url: https://github.com/wilsonbright/ilolink-mcp
+  name: ilolink-mcp
+  owner: wilsonbright
+server:
+  subdirectory: /
+  name: ilolink
+  description: Publish docs to shareable links with read analytics, and share a
+    team registry of agent skills. Official hosted remote MCP server from
+    ilolink at https://mcp.ilolink.com/mcp (streamable HTTP, OAuth 2.1 sign-in).
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
