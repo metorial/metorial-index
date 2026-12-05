@@ -1,0 +1,19 @@
+description: Zero-dependency stdio-to-Streamable-HTTP MCP launcher and hosted
+  configuration hub for 10 public Apify Remote MCP servers operated under
+  salmon_chaparral and registered in the Official MCP Registry
+  (io.github.CraftCamp1/*). Covers Greenhouse/Lever/Ashby ATS jobs, B2B domain
+  contact and tech-stack enrichment, Shopify store intelligence, SEO and
+  llms.txt audits, iOS/Android App Store metadata, real-time news and RSS
+  extraction, Polymarket and Kalshi prediction market odds, SEC EDGAR filings,
+  Substack and podcast intel, and browser/IDE extension marketplace analytics.
+skills:
+  - Query live job postings across Greenhouse, Lever, and Ashby career sites
+  - Enrich company domains with public contacts, emails, and technology stacks
+  - Inspect Shopify store product catalogs, apps, themes, and store metadata
+  - Audit technical SEO, structured data, and llms.txt crawlability
+  - Retrieve iOS App Store and Google Play app metadata and user reviews
+  - Stream clean news articles and RSS feeds for research agents
+  - Fetch live Polymarket and Kalshi prediction market odds and orderbooks
+  - Extract SEC EDGAR 10-K, 8-K, XBRL, Form 4, and Form D filings
+  - Index Substack newsletters, podcast feeds, and episode metadata
+  - Analyze Chrome Web Store, VS Code, and JetBrains plugin listings

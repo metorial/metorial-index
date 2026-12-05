@@ -1,0 +1,18 @@
+identifier: craftcamp1/apify-mcp-servers/apify-mcp-servers
+repo:
+  provider: github.com
+  url: https://github.com/CraftCamp1/apify-mcp-servers
+  name: apify-mcp-servers
+  owner: craftcamp1
+server:
+  subdirectory: /
+  name: CraftCamp Web Intelligence MCP Servers (Apify)
+  description: Zero-dependency stdio-to-Streamable-HTTP MCP launcher and 10
+    hosted Apify Remote MCP servers covering ATS jobs, domain enrichment,
+    Shopify store intel, SEO and llms.txt audits, mobile App Store analytics,
+    news and RSS extraction, Polymarket and Kalshi odds, SEC EDGAR filings,
+    Substack and podcast intel, and browser/IDE extension marketplaces.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: true
