@@ -1,0 +1,14 @@
+identifier: jeremy665/theseoagent-mcp/theseoagent-mcp
+repo:
+  provider: github.com
+  url: https://github.com/jeremy665/theseoagent-mcp
+  name: theseoagent-mcp
+  owner: jeremy665
+server:
+  subdirectory: /
+  name: The SEO Agent MCP
+  description: Official OAuth 2.1 remote MCP server for SEO automation, technical/AEO audits, Google Search Console insights, keyword research, and confirmed CMS publishing.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
