@@ -1,0 +1,7 @@
+description: Official remote Streamable HTTP MCP server for The SEO Agent (https://www.theseoagent.ai/mcp) with OAuth 2.1 (PKCE S256, DCR, CIMD) and 23 split read/write tools (0 delete tools) for technical SEO and AEO audits, Google Search Console quick wins, real keyword volume data, article briefs, workspace drafts, and confirmed CMS publishing.
+skills:
+- Technical SEO and AI Search (AEO) website audits
+- Google Search Console CTR gaps, striking-distance queries, and decaying page detection
+- Real monthly keyword search volume, difficulty, and intent lookup
+- Brand-aligned SEO article brief generation and workspace draft management
+- Two-step confirmed publishing to WordPress, Webflow, Shopify, Ghost, Wix, and webhooks
