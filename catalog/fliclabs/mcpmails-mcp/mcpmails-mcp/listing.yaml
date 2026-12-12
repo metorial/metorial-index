@@ -1,0 +1,7 @@
+description: Official remote Streamable HTTP MCP server for MCPMails (https://mcpmails.com/mcp, 85+ tools) enabling AI agents to send real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, USPS Certified Mail with Electronic Return Receipt, MICR checks, bulk CSV, EDDM street drops) and manage bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base Mainnet USDC.
+skills:
+- Quote and send 4x6 and 6x9 full-bleed USPS photo postcards and First-Class letters
+- Dispatch USPS Certified Mail with Electronic Return Receipt and delivery evidence
+- Look up USPS Every Door Direct Mail (EDDM) carrier routes and launch neighborhood drops
+- Settle physical mail autonomously via HTTP x402 Base Mainnet USDC or Stripe Checkout
+- Provision and monitor bare-metal custom-domain agent email fleets

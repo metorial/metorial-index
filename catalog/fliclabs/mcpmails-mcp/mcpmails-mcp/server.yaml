@@ -1,0 +1,14 @@
+identifier: fliclabs/mcpmails-mcp/mcpmails-mcp
+repo:
+  provider: github.com
+  url: https://github.com/FlicLabs/mcpmails-mcp
+  name: mcpmails-mcp
+  owner: FlicLabs
+server:
+  subdirectory: /
+  name: MCPMails
+  description: Official remote Streamable HTTP MCP server (85+ tools) for real physical USPS mail (postcards, First-Class letters, Certified Mail, checks, bulk CSV, EDDM) and bare-metal agent email fleets with Stripe or HTTP x402 Base USDC.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
