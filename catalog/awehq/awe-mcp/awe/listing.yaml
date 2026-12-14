@@ -1,0 +1,9 @@
+description: Personal assistant MCP with memory, calendar, mail, files, reminders,
+  and browser errands. Hosted Streamable HTTP endpoint with OAuth at mcp.awe.run.
+skills:
+  - Search and update personal memory
+  - Manage calendar events and reminders
+  - Read and send mail with confirmation
+  - Work with local files
+  - Run browser errands on the user's computer
+  - Connect through Streamable HTTP with OAuth
