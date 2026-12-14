@@ -1,0 +1,16 @@
+identifier: awehq/awe-mcp/awe
+repo:
+  provider: github.com
+  url: https://github.com/awehq/awe-mcp
+  name: awe-mcp
+  owner: awehq
+server:
+  subdirectory: /
+  name: awe
+  description: Remote MCP for awe — memory, calendar, mail, files, reminders, browser
+    errands. Streamable HTTP + OAuth personal assistant that runs against your
+    computer and accounts.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: true
