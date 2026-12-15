@@ -10,7 +10,7 @@ If you want to add a new MCP server or update an existing one, please either cre
 ## Need Help?
 
 If you run into issues or have questions:
-- Check our [issues](https://github.com/metorial/mcp-containers/issues) page — someone else may have run into the same thing.
+- Check our [issues](https://github.com/metorial/metorial-index/issues) page — someone else may have run into the same thing.
 - Or feel free to open a new issue!
 
 Thanks again for contributing ❤️
