@@ -1,0 +1,14 @@
+identifier: autotouch-ai/autotouch-mcp/autotouch-mcp
+repo:
+  provider: github.com
+  url: https://github.com/Autotouch-AI/autotouch-mcp
+  name: autotouch-mcp
+  owner: Autotouch-AI
+server:
+  subdirectory: /
+  name: Autotouch AI
+  description: Official remote Streamable HTTP MCP server (OAuth) for Autotouch AI — research B2B accounts, find contacts, build Research Tables, review buying signals, and run multichannel sequences and tasks.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
