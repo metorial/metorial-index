@@ -1,0 +1,6 @@
+description: Official zero-key, read-only stdio MCP server for BullModel (https://www.bullmodel.com/?utm_source=mcp&utm_medium=metorial), enabling coding agents to search real-time LLM pricing across 220+ models, inspect measured throughput (tok/s), simulate $1 token budgets with 4:1:1 prefix caching, and generate client setup snippets.
+skills:
+- Search and rank 220+ live in-stock LLM models by pricing, context window, and measured throughput
+- Estimate uncached and 4:1:1 prefix-cached token budgets for any USD amount
+- List live model highlights for budget coding, high throughput, flagship agents, and 1M+ context windows
+- Generate ready-to-run endpoint configurations for Claude Code, Codex CLI, OpenCode, Cline, Cursor, and Python SDK
