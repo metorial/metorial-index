@@ -1,0 +1,14 @@
+identifier: bullmodel/bullmodel-mcp/bullmodel-mcp
+repo:
+  provider: github.com
+  url: https://github.com/BullModel/bullmodel-mcp
+  name: bullmodel-mcp
+  owner: BullModel
+server:
+  subdirectory: /
+  name: BullModel MCP
+  description: Zero-key, read-only stdio MCP server for live LLM token pricing (220+ models), throughput benchmarks, $1 cache-aware budgets, and coding agent setup snippets.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: true
