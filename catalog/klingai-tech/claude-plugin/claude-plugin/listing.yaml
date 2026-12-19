@@ -1,6 +1,6 @@
-description: Official Kling AI remote MCP server and plugin supporting text-to-video, image-to-video, Omni-Reference, Motion Control choreography, image generation and editing, Audio 1.0 & voice management, and reusable Elements via https://kling.ai/mcp/plugin.
+description: Official Kling AI (Global) remote MCP server and plugin supporting Kling 4.5 Preview (3–45s video, 480p Draft-to-1080p via draft_to_final_video), Kling 4.0, Kling Image 4.0, Omni-Reference, Motion Control choreography, Kling Audio 1.0 & voice management, and reusable Elements via https://kling.ai/mcp/plugin.
 skills:
-- Text-to-Video & Image-to-Video generation
-- Omni-Reference & Motion Control choreography
-- AI Image generation & reference editing
-- Audio 1.0, voice creation & Elements management
+- Kling 4.5 Preview & Kling 4.0 Video Generation
+- Omni-Reference & Motion Control Choreography
+- AI Image Generation & Reference Editing
+- Kling Audio 1.0, Voice Creation & Elements Management

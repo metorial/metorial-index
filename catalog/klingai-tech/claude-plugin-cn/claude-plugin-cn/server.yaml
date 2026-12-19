@@ -1,0 +1,14 @@
+identifier: klingai-tech/claude-plugin-cn/claude-plugin-cn
+repo:
+  provider: github.com
+  url: https://github.com/klingai-tech/claude-plugin-cn
+  name: claude-plugin-cn
+  owner: klingai-tech
+server:
+  subdirectory: /
+  name: Kling AI Official MCP (China Mainland)
+  description: Official China Mainland (klingai.com) remote MCP server and creative skills plugin for Kling 4.5 Preview video, image, and audio generation.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
