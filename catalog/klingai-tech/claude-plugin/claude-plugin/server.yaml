@@ -1,0 +1,14 @@
+identifier: klingai-tech/claude-plugin/claude-plugin
+repo:
+  provider: github.com
+  url: https://github.com/klingai-tech/claude-plugin
+  name: claude-plugin
+  owner: klingai-tech
+server:
+  subdirectory: /
+  name: Kling AI Official MCP
+  description: Official remote MCP server and creative skills plugin for Kling AI video, image, and audio generation.
+  flags:
+    isOfficial: true
+    isCommunity: false
+    isHostable: false
